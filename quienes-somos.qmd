@@ -1,0 +1,29 @@
+---
+title: "Quiénes somos"
+---
+
+El Grupo de Trabajo de Bioestadística reúne a los miembros de la SEIO interesados en la metodología estadística aplicada a las ciencias de la vida y de la salud: medicina, epidemiología, salud pública, biología, genética y áreas afines.
+
+El grupo se organiza en torno al Congreso Nacional de Estadística e Investigación Operativa, donde celebra su reunión anual y organiza sesiones temáticas, y mantiene su actividad entre congresos mediante actividades conjuntas con otros grupos y redes.
+
+## Coordinación
+
+::: {.coord}
+**Inmaculada Arostegui Madariaga**
+
+Departamento de Matemáticas · Facultad de Ciencia y Tecnología  
+Universidad del País Vasco UPV/EHU  
+Barrio Sarriena s/n, 48940 Leioa
+:::
+
+::: {.coord}
+**Jordi Cortés Martínez**
+
+Departament d'Estadística i Investigació Operativa  
+Universitat Politècnica de Catalunya  
+C/ Jordi Girona 1-3, 08034 Barcelona
+:::
+
+## Coordinaciones anteriores
+
+- David Conesa (hasta 2025)

@@ -1,0 +1,9 @@
+:root { --gt-teal: #0f6e6e; --gt-coral: #e4572e; }
+.navbar-logo { max-height: 34px; }
+h1, h2, h3 { color: var(--gt-teal); }
+a { color: var(--gt-teal); }
+.hero { display: flex; gap: 2rem; align-items: center; margin: 1rem 0 2rem; }
+.hero img { width: 140px; flex-shrink: 0; }
+.coord { border-left: 4px solid var(--gt-coral); padding: .4rem 1rem; margin-bottom: 1.2rem; }
+.coord p { margin: 0; }
+@media (max-width: 600px) { .hero { flex-direction: column; text-align: center; } }

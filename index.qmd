@@ -1,0 +1,32 @@
+---
+title: "Grupo de Trabajo de Bioestadística"
+subtitle: "Sociedad de Estadística e Investigación Operativa (SEIO)"
+page-layout: full
+---
+
+::: {.hero}
+![](img/logo.svg){fig-alt="Logo del GT de Bioestadística"}
+
+El **Grupo de Trabajo de Bioestadística** de la SEIO promueve, difunde y coordina actividades científicas en el ámbito de la estadística aplicada a las ciencias de la vida y de la salud.
+:::
+
+## Nuestros objetivos
+
+- Reforzar la cohesión de la comunidad de bioestadísticos dentro de la SEIO.
+- Fomentar la colaboración con otros grupos temáticos de la SEIO y con sociedades y redes afines, como la Sociedad Española de Biometría (SEB) y BioStatNet.
+- Promover la participación de jóvenes investigadores en las actividades de la Sociedad.
+
+## Últimas actividades
+
+- **Noviembre 2025** · VII Congreso de Jóvenes Investigadores en Diseño de Experimentos y Bioestadística (Ciudad Real), organizado junto con el GT de Diseño de Experimentos.
+- **Junio 2025** · Reunión del grupo en el XLI Congreso Nacional de Estadística e Investigación Operativa (Lleida).
+
+[Ver todas las actividades →](actividades.qmd)
+
+## Con el apoyo de
+
+[Sociedad de Estadística e Investigación Operativa (SEIO)](https://www.seio.es)
+
+## ¿Quieres participar?
+
+Consulta [cómo unirte](unete.qmd) o escríbenos a [bioestadistica@seio.es](mailto:bioestadistica@seio.es).

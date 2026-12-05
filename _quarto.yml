@@ -1,0 +1,47 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - .nojekyll
+
+lang: es
+
+website:
+  title: "GT Bioestadística · SEIO"
+  site-url: https://seio-bioestadistica.github.io
+  description: "Grupo de Trabajo de Bioestadística de la Sociedad de Estadística e Investigación Operativa (SEIO)"
+  favicon: img/logo.svg
+  navbar:
+    background: "#0f6e6e"
+    foreground: "#ffffff"
+    left:
+      - href: index.qmd
+        text: Inicio
+      - text: Sobre el grupo
+        menu:
+          - href: quienes-somos.qmd
+            text: Quiénes somos
+          - href: unete.qmd
+            text: Cómo unirse
+          - href: contacto.qmd
+            text: Contacto
+      - href: actividades.qmd
+        text: Actividades
+    right:
+      - text: SEIO
+        href: https://www.seio.es
+      - icon: envelope
+        href: mailto:bioestadistica@seio.es
+        aria-label: Correo
+  page-footer:
+    left: "© 2026 Grupo de Trabajo de Bioestadística · SEIO"
+    right:
+      - icon: github
+        href: https://github.com/seio-bioestadistica
+        aria-label: GitHub
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false

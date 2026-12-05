@@ -1,0 +1,9 @@
+---
+title: "Contacto"
+---
+
+Para cualquier consulta sobre el grupo, sus actividades o cómo participar:
+
+📧 [bioestadistica@seio.es](mailto:bioestadistica@seio.es)
+
+También puedes contactar directamente con la [coordinación del grupo](quienes-somos.qmd#coordinación).
