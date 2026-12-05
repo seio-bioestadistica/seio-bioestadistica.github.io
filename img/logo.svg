@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="GT Bioestadística SEIO">
+  <circle cx="60" cy="60" r="56" fill="#ffffff" stroke="#0f6e6e" stroke-width="6"/>
+  <!-- curva de densidad -->
+  <path d="M14 84 C34 84 40 34 60 34 C80 34 86 84 106 84" fill="#0f6e6e" fill-opacity="0.15" stroke="#0f6e6e" stroke-width="5" stroke-linecap="round"/>
+  <!-- latido -->
+  <polyline points="18,70 42,70 50,56 58,88 66,46 74,70 102,70" fill="none" stroke="#e4572e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
