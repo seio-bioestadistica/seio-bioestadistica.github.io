@@ -32,11 +32,11 @@ Sesión invitada promovida por el Grupo de Trabajo de Bioestadística, dedicada 
 
 **Organización y moderación:** Jacobo de Uña-Álvarez (Universidade de Vigo)
 
-**Ponencias:**
+<!-- **Ponencias:** -->
 
-1. *Youden index-based methods to select and combine biomarkers and covariates*. Claudio J. Salaroli (Universidad Complutense de Madrid)
-2. *Graphical model inference with external network data*. Jack Jewson (Universitat Pompeu Fabra)
-3. *A penalized reduced rank proportional hazards model for age-related multimorbidity event data*. Mar Rodríguez-Girondo (Leiden University Medical Center)
-4. *Challenges of variable selection for compositional data*. M. Luz Calle (Universitat de Vic)
+<!-- 1. *Youden index-based methods to select and combine biomarkers and covariates*. Claudio J. Salaroli (Universidad Complutense de Madrid) -->
+<!-- 2. *Graphical model inference with external network data*. Jack Jewson (Universitat Pompeu Fabra) -->
+<!-- 3. *A penalized reduced rank proportional hazards model for age-related multimorbidity event data*. Mar Rodríguez-Girondo (Leiden University Medical Center) -->
+<!-- 4. *Challenges of variable selection for compositional data*. M. Luz Calle (Universitat de Vic) -->
 
 [Programa de la sesión (PDF)](files/SEIO2023_Challenges_in_complex_data.pdf)
