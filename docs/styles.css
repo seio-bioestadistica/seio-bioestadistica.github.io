@@ -7,3 +7,10 @@ a { color: var(--gt-teal); }
 .coord { border-left: 4px solid var(--gt-coral); padding: .4rem 1rem; margin-bottom: 1.2rem; }
 .coord p { margin: 0; }
 @media (max-width: 600px) { .hero { flex-direction: column; text-align: center; } }
+
+
+.nav-footer-center img {
+  height: 50px !important;
+  max-height: none !important;
+  width: auto;
+}

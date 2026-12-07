@@ -26,7 +26,8 @@ El **Grupo de Trabajo de Bioestadística** de la SEIO promueve, difunde y coordi
 
 ## Con el apoyo de
 
-[Sociedad de Estadística e Investigación Operativa (SEIO)](https://www.seio.es)
+
+[](img/seio-logo.png){width=220px}](https://www.seio.es)
 
 ## ¿Quieres participar?
 

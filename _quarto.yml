@@ -35,6 +35,9 @@ website:
         aria-label: Correo
   page-footer:
     left: "© 2026 Grupo de Trabajo de Bioestadística · SEIO"
+    center:
+      - text: "![](/img/seio-logo.png){height=32px}"
+        href: https://www.seio.es
     right:
       - icon: github
         href: https://github.com/seio-bioestadistica
