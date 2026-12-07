@@ -22,3 +22,21 @@ Organizado conjuntamente con el Grupo de Trabajo de Diseño de Experimentos de l
 *12 de junio de 2025 · Lleida*
 
 Durante la reunión anual se revisaron las actividades del último periodo y se debatieron las propuestas para los próximos años. Se anunció el relevo en la coordinación del grupo, que pasó de David Conesa a la nueva coordinación, y se acordó centrar la actividad de 2025-2026 en la organización de sesiones temáticas en el siguiente congreso de la SEIO.
+
+## 2023
+
+### Sesión invitada "Challenges in Complex Data"
+*XL Congreso Nacional de Estadística e Investigación Operativa (SEIO 2023) · 7–10 de noviembre de 2023 · Elche*
+
+Sesión invitada promovida por el Grupo de Trabajo de Bioestadística, dedicada a los retos metodológicos del análisis de datos complejos en ciencias de la salud.
+
+**Organización y moderación:** Jacobo de Uña-Álvarez (Universidade de Vigo)
+
+**Ponencias:**
+
+1. *Youden index-based methods to select and combine biomarkers and covariates*. Claudio J. Salaroli (Universidad Complutense de Madrid)
+2. *Graphical model inference with external network data*. Jack Jewson (Universitat Pompeu Fabra)
+3. *A penalized reduced rank proportional hazards model for age-related multimorbidity event data*. Mar Rodríguez-Girondo (Leiden University Medical Center)
+4. *Challenges of variable selection for compositional data*. M. Luz Calle (Universitat de Vic)
+
+[Programa de la sesión (PDF)](files/SEIO2023_Challenges_in_complex_data.pdf)
